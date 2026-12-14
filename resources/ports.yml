@@ -2593,4 +2593,7 @@ showcases:
   - title: Julia
     description: A WebGL based fractal renderer.
     link: https://destructor-ben.github.io/julia/
+  - title: Hyperbox
+    description: A native email and calendar client in Rust and Qt, with Catppuccin built in. HTML mail follows the theme too.
+    link: https://hyperbox.email
 # yaml-language-server: $schema=./ports.schema.json
