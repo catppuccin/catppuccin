@@ -2593,4 +2593,7 @@ showcases:
   - title: Julia
     description: A WebGL based fractal renderer.
     link: https://destructor-ben.github.io/julia/
+  - title: VimCommander
+    description: A two-pane graphical file manager driven with vim keys, with Catppuccin Mocha, Macchiato, Frappé and Latte themes built in.
+    link: https://github.com/vim4all/VimCommander
 # yaml-language-server: $schema=./ports.schema.json
