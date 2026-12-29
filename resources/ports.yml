@@ -2593,4 +2593,7 @@ showcases:
   - title: Julia
     description: A WebGL based fractal renderer.
     link: https://destructor-ben.github.io/julia/
+  - title: usage
+    description: A macOS menu bar and Windows tray app for AI coding quotas, with all four flavors in its built-in Catppuccin theme.
+    link: https://github.com/aqua5230/usage
 # yaml-language-server: $schema=./ports.schema.json
